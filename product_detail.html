@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Noto+Serif:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#f0e0d2",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed-dim": "#d3c4b7",
+                        "tertiary-fixed": "#e3e3de",
+                        "on-secondary-fixed-variant": "#4f453b",
+                        "background": "#fbf9f9",
+                        "surface-tint": "#5f5e5e",
+                        "on-primary-container": "#858383",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed": "#221a12",
+                        "on-surface-variant": "#444748",
+                        "primary-fixed": "#e5e2e1",
+                        "surface": "#fbf9f9",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#f0e0d2",
+                        "on-surface": "#1b1c1c",
+                        "surface-dim": "#dbdad9",
+                        "on-tertiary-container": "#838480",
+                        "tertiary-container": "#1a1c19",
+                        "surface-container-low": "#f5f3f3",
+                        "surface-container-highest": "#e4e2e2",
+                        "surface-bright": "#fbf9f9",
+                        "tertiary": "#000000",
+                        "surface-container": "#efeded",
+                        "outline-variant": "#c4c7c7",
+                        "tertiary-fixed-dim": "#c6c7c2",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "on-secondary": "#ffffff",
+                        "surface-container-high": "#e9e8e7",
+                        "on-secondary-container": "#6e6258",
+                        "on-error-container": "#93000a",
+                        "outline": "#747878",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#303031",
+                        "surface-variant": "#e4e2e2",
+                        "primary": "#000000",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#454744",
+                        "on-primary-fixed-variant": "#474746",
+                        "on-tertiary-fixed": "#1a1c19",
+                        "on-background": "#1b1c1c",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-container": "#1c1b1b",
+                        "inverse-primary": "#c8c6c5",
+                        "inverse-on-surface": "#f2f0f0",
+                        "secondary": "#685c52",
+                        "on-primary-fixed": "#1c1b1b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "gutter": "24px",
+                        "section-gap": "120px",
+                        "margin-x": "64px",
+                        "container-max": "1440px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Manrope"],
+                        "headline-lg": ["Noto Serif"],
+                        "body-lg": ["Manrope"],
+                        "headline-md": ["Noto Serif"],
+                        "ui-button": ["Manrope"],
+                        "display-xl": ["Noto Serif"],
+                        "body-md": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", { "lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "headline-lg": ["40px", { "lineHeight": "1.2", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "400" }],
+                        "ui-button": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "display-xl": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopAppBar -->
+<header class="bg-background sticky top-0 z-50 border-b border-outline-variant">
+<div class="flex justify-between items-center w-full px-margin-x h-20 max-w-container-max mx-auto">
+<div class="flex items-center">
+<button class="hover:opacity-70 transition-opacity duration-300">
+<span class="material-symbols-outlined text-primary" data-icon="search">search</span>
+</button>
+</div>
+<h1 class="font-display-xl text-[32px] md:text-display-xl tracking-widest text-primary cursor-pointer" onclick="window.location.href='index.html'">VOGUE MODE</h1>
+<div class="flex items-center">
+<button class="hover:opacity-70 transition-opacity duration-300">
+<span class="material-symbols-outlined text-primary" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-container-max mx-auto px-margin-x pt-unit * 4">
+<!-- Breadcrumbs -->
+<nav class="flex py-8 gap-2 text-secondary font-label-caps text-label-caps uppercase tracking-wider">
+<a class="hover:text-primary transition-colors" href="index.html">首頁</a>
+<span>/</span>
+<a class="hover:text-primary transition-colors" href="product_list.html">女裝</a>
+<span>/</span>
+<a class="hover:text-primary transition-colors" href="product_list.html">洋裝</a>
+<span>/</span>
+<span class="text-primary font-bold">絲綢印花連身裙</span>
+</nav>
+<!-- Product Hero Section -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter mb-section-gap">
+<!-- Image Gallery -->
+<div class="lg:col-span-7 space-y-gutter">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container">
+<img alt="French Elegant Silk Printed Dress" class="w-full h-full object-cover" data-alt="A high-end editorial fashion photograph of a woman wearing a French elegant silk printed dress. The setting is a minimalist, sun-drenched Parisian apartment with soft, high-key lighting that emphasizes the luxurious sheen and fluid drape of the silk. The color palette is composed of sophisticated neutral tones, champagne gold, and deep emerald accents, reflecting an atmosphere of quiet luxury and refined fashion curation." src="https://lh3.googleusercontent.com/aida/ADBb0ugF34YCi8AS2RCjFQgr3k0qS0HKD8gqQezrutAhBKUBZbZ06GlB3bDBEqfSuewmAPmz8Y-t3_Cs1Hrx7JuIVfnzRTu3EqfdLrp72n82QTtlRljr31_126934oO5Gtn00PBPfszdL69sB32VefnTCPHxAg1geliq8NatBoA95qtFT53TAKuRawueyZzuMHzjlZNnTWhUlXk9fiCD1aMwjHj9WjGRRy9oFRz1xdLztjrH5StLhzJtuNxydQ"/>
+</div>
+<div class="grid grid-cols-4 gap-4">
+<div class="aspect-square bg-surface-container overflow-hidden group cursor-pointer border border-transparent hover:border-primary transition-all">
+<img class="w-full h-full object-cover opacity-80 group-hover:opacity-100" data-alt="A close-up detailed shot focusing on the intricate floral pattern and high-quality silk texture of a luxury dress. The lighting is soft and diffused, highlighting the delicate weave and subtle shimmer of the fabric. The background is a blurred, minimalist studio setting in soft beige tones to ensure the product remains the focal point of this editorial presentation." src="https://lh3.googleusercontent.com/aida/ADBb0ugF34YCi8AS2RCjFQgr3k0qS0HKD8gqQezrutAhBKUBZbZ06GlB3bDBEqfSuewmAPmz8Y-t3_Cs1Hrx7JuIVfnzRTu3EqfdLrp72n82QTtlRljr31_126934oO5Gtn00PBPfszdL69sB32VefnTCPHxAg1geliq8NatBoA95qtFT53TAKuRawueyZzuMHzjlZNnTWhUlXk9fiCD1aMwjHj9WjGRRy9oFRz1xdLztjrH5StLhzJtuNxydQ"/>
+</div>
+<div class="aspect-square bg-surface-container overflow-hidden group cursor-pointer border border-transparent hover:border-primary transition-all">
+<img class="w-full h-full object-cover opacity-80 group-hover:opacity-100" data-alt="Side profile view of a flowing silk dress on a fashion model, showcasing the elegant silhouette and movement of the garment. The lighting is directional but soft, creating gentle shadows that define the shape. The scene is set against a clean, off-white gallery wall, maintaining the brand's minimalist and sophisticated visual identity." src="https://lh3.googleusercontent.com/aida/ADBb0ugF34YCi8AS2RCjFQgr3k0qS0HKD8gqQezrutAhBKUBZbZ06GlB3bDBEqfSuewmAPmz8Y-t3_Cs1Hrx7JuIVfnzRTu3EqfdLrp72n82QTtlRljr31_126934oO5Gtn00PBPfszdL69sB32VefnTCPHxAg1geliq8NatBoA95qtFT53TAKuRawueyZzuMHzjlZNnTWhUlXk9fiCD1aMwjHj9WjGRRy9oFRz1xdLztjrH5StLhzJtuNxydQ"/>
+</div>
+<div class="aspect-square bg-surface-container overflow-hidden group cursor-pointer border border-transparent hover:border-primary transition-all">
+<img class="w-full h-full object-cover opacity-80 group-hover:opacity-100" data-alt="Detail shot of the back of a high-end silk dress, highlighting the delicate zipper closure and refined stitching. The atmosphere is serene and professional, with a color palette of warm whites and soft greys. The image conveys a sense of artisanal craftsmanship and premium quality typical of a luxury boutique brand." src="https://lh3.googleusercontent.com/aida/ADBb0ugF34YCi8AS2RCjFQgr3k0qS0HKD8gqQezrutAhBKUBZbZ06GlB3bDBEqfSuewmAPmz8Y-t3_Cs1Hrx7JuIVfnzRTu3EqfdLrp72n82QTtlRljr31_126934oO5Gtn00PBPfszdL69sB32VefnTCPHxAg1geliq8NatBoA95qtFT53TAKuRawueyZzuMHzjlZNnTWhUlXk9fiCD1aMwjHj9WjGRRy9oFRz1xdLztjrH5StLhzJtuNxydQ"/>
+</div>
+<div class="aspect-square bg-surface-container overflow-hidden group cursor-pointer border border-transparent hover:border-primary transition-all">
+<img class="w-full h-full object-cover opacity-80 group-hover:opacity-100" data-alt="Low-angle fashion shot of the hemline of a silk dress in motion, illustrating the lightweight and breathable nature of the fabric. The lighting is bright and modern, creating a clean light-mode aesthetic. The composition emphasizes the asymmetrical balance and editorial feel of the VOGUE MODE collection." src="https://lh3.googleusercontent.com/aida/ADBb0ugF34YCi8AS2RCjFQgr3k0qS0HKD8gqQezrutAhBKUBZbZ06GlB3bDBEqfSuewmAPmz8Y-t3_Cs1Hrx7JuIVfnzRTu3EqfdLrp72n82QTtlRljr31_126934oO5Gtn00PBPfszdL69sB32VefnTCPHxAg1geliq8NatBoA95qtFT53TAKuRawueyZzuMHzjlZNnTWhUlXk9fiCD1aMwjHj9WjGRRy9oFRz1xdLztjrH5StLhzJtuNxydQ"/>
+</div>
+</div>
+</div>
+<!-- Product Details -->
+<div class="lg:col-span-5 flex flex-col pt-4">
+<div class="mb-8">
+<h2 class="font-headline-lg text-headline-lg mb-2">法式優雅絲綢印花連身裙</h2>
+<div class="flex items-center gap-4 mb-6">
+<span class="font-body-lg text-2xl text-primary">NT$ 8,800</span>
+<span class="text-on-surface-variant line-through text-body-md">NT$ 12,500</span>
+</div>
+<div class="flex items-center gap-2 mb-8">
+<div class="flex text-[#FFD700]">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+<span class="font-label-caps text-label-caps text-secondary">(128 則評論)</span>
+</div>
+</div>
+<!-- Variations -->
+<div class="space-y-8 mb-10">
+<div>
+<p class="font-label-caps text-label-caps uppercase mb-4 tracking-widest">顏色：香檳金</p>
+<div class="flex gap-4">
+<button class="w-8 h-8 rounded-full bg-[#E5D5C5] border-2 border-primary ring-2 ring-offset-2 ring-transparent transition-all"></button>
+<button class="w-8 h-8 rounded-full bg-[#1A237E] border-2 border-transparent hover:border-outline transition-all"></button>
+<button class="w-8 h-8 rounded-full bg-[#004D40] border-2 border-transparent hover:border-outline transition-all"></button>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-center mb-4">
+<p class="font-label-caps text-label-caps uppercase tracking-widest">尺寸</p>
+<button class="text-label-caps underline text-secondary hover:text-primary transition-colors">尺寸指南</button>
+</div>
+<div class="grid grid-cols-4 gap-2">
+<button class="py-3 border border-outline text-label-caps hover:bg-secondary-container transition-all">S</button>
+<button class="py-3 border-2 border-primary bg-primary text-on-primary text-label-caps">M</button>
+<button class="py-3 border border-outline text-label-caps hover:bg-secondary-container transition-all">L</button>
+<button class="py-3 border border-outline text-label-caps opacity-50 cursor-not-allowed">XL</button>
+</div>
+</div>
+<div>
+<p class="font-label-caps text-label-caps uppercase mb-4 tracking-widest">數量</p>
+<div class="inline-flex items-center border border-outline h-12">
+<button class="px-4 h-full hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[16px]" data-icon="remove">remove</span>
+</button>
+<span class="w-12 text-center font-body-md">1</span>
+<button class="px-4 h-full hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[16px]" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="space-y-4">
+<button class="w-full bg-primary text-on-primary py-5 font-ui-button text-ui-button uppercase tracking-widest hover:opacity-90 transition-opacity">
+                        加入購物車
+                    </button>
+<button class="w-full border border-primary text-primary py-5 font-ui-button text-ui-button uppercase tracking-widest hover:bg-surface-container transition-all">
+                        立即購買
+                    </button>
+<button class="w-full flex items-center justify-center gap-2 py-4 text-secondary hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="favorite">favorite</span>
+<span class="font-label-caps text-label-caps uppercase tracking-widest">加入願望清單</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Info Tabs -->
+<section class="mb-section-gap border-t border-outline-variant pt-12">
+<div class="flex gap-12 border-b border-outline-variant mb-12">
+<button class="pb-4 border-b-2 border-primary font-label-caps text-label-caps uppercase tracking-widest text-primary">商品描述</button>
+<button class="pb-4 border-b-2 border-transparent font-label-caps text-label-caps uppercase tracking-widest text-secondary hover:text-primary transition-colors">尺寸指南</button>
+<button class="pb-4 border-b-2 border-transparent font-label-caps text-label-caps uppercase tracking-widest text-secondary hover:text-primary transition-colors">運送與退換貨</button>
+</div>
+<div class="max-w-3xl">
+<p class="text-body-lg mb-8 leading-relaxed">
+                    這款法式優雅絲綢印花連身裙展現了純粹的時尚美學。採用100%頂級桑蠶絲面料，手感細膩如水，印花圖案靈感源自19世紀法國宮廷花園。剪裁立體修身，流暢的裙襬隨步履搖曳，完美平衡了現代極簡與古典優雅。
+                </p>
+<ul class="space-y-4 font-body-md text-secondary">
+<li class="flex items-center gap-4"><span class="w-1.5 h-1.5 bg-primary"></span> 100% 頂級桑蠶絲 (Mulberry Silk)</li>
+<li class="flex items-center gap-4"><span class="w-1.5 h-1.5 bg-primary"></span> 獨家手繪印花設計</li>
+<li class="flex items-center gap-4"><span class="w-1.5 h-1.5 bg-primary"></span> 隱形拉鍊設計與絲綢內襯</li>
+<li class="flex items-center gap-4"><span class="w-1.5 h-1.5 bg-primary"></span> 建議專業乾洗</li>
+</ul>
+</div>
+</section>
+<!-- Recommendations Section -->
+<section class="mb-section-gap">
+<h3 class="font-headline-md text-headline-md text-center mb-16 tracking-wide">你可能也會喜歡</h3>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Item 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] bg-surface-container mb-6 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A clean product shot of a minimalist white linen blouse arranged on a marble surface. The lighting is bright and airy, typical of a high-end fashion catalog. The overall aesthetic is calm, professional, and sophisticated, aligning with the VOGUE MODE editorial guidelines." src="https://lh3.googleusercontent.com/aida/ADBb0ugF34YCi8AS2RCjFQgr3k0qS0HKD8gqQezrutAhBKUBZbZ06GlB3bDBEqfSuewmAPmz8Y-t3_Cs1Hrx7JuIVfnzRTu3EqfdLrp72n82QTtlRljr31_126934oO5Gtn00PBPfszdL69sB32VefnTCPHxAg1geliq8NatBoA95qtFT53TAKuRawueyZzuMHzjlZNnTWhUlXk9fiCD1aMwjHj9WjGRRy9oFRz1xdLztjrH5StLhzJtuNxydQ"/>
+<button class="absolute bottom-4 right-4 bg-white/80 p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="text-center">
+<p class="font-headline-md text-[18px] mb-1">純白亞麻襯衫</p>
+<p class="font-label-caps text-secondary">NT$ 3,200</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] bg-surface-container mb-6 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A luxurious fashion shot of a camel hair coat draped over a minimalist chair in a high-end boutique setting. Warm, directional lighting creates soft depth and highlights the premium texture of the material. The scene is uncluttered and breathes with significant negative space." src="https://lh3.googleusercontent.com/aida/ADBb0ugF34YCi8AS2RCjFQgr3k0qS0HKD8gqQezrutAhBKUBZbZ06GlB3bDBEqfSuewmAPmz8Y-t3_Cs1Hrx7JuIVfnzRTu3EqfdLrp72n82QTtlRljr31_126934oO5Gtn00PBPfszdL69sB32VefnTCPHxAg1geliq8NatBoA95qtFT53TAKuRawueyZzuMHzjlZNnTWhUlXk9fiCD1aMwjHj9WjGRRy9oFRz1xdLztjrH5StLhzJtuNxydQ"/>
+<button class="absolute bottom-4 right-4 bg-white/80 p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="text-center">
+<p class="font-headline-md text-[18px] mb-1">經典駱駝毛大衣</p>
+<p class="font-label-caps text-secondary">NT$ 15,800</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] bg-surface-container mb-6 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Detail view of a handcrafted leather handbag sitting on a geometric concrete plinth. The lighting is high-contrast but refined, accentuating the sleek lines and fine grain of the leather. The color palette is restricted to blacks and grays, evoking modern corporate luxury." src="https://lh3.googleusercontent.com/aida/ADBb0ugF34YCi8AS2RCjFQgr3k0qS0HKD8gqQezrutAhBKUBZbZ06GlB3bDBEqfSuewmAPmz8Y-t3_Cs1Hrx7JuIVfnzRTu3EqfdLrp72n82QTtlRljr31_126934oO5Gtn00PBPfszdL69sB32VefnTCPHxAg1geliq8NatBoA95qtFT53TAKuRawueyZzuMHzjlZNnTWhUlXk9fiCD1aMwjHj9WjGRRy9oFRz1xdLztjrH5StLhzJtuNxydQ"/>
+<button class="absolute bottom-4 right-4 bg-white/80 p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="text-center">
+<p class="font-headline-md text-[18px] mb-1">極簡真皮手袋</p>
+<p class="font-label-caps text-secondary">NT$ 12,500</p>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] bg-surface-container mb-6 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Artistic composition featuring a pair of elegant silk trousers hanging in a minimalist walk-in closet. The light is soft and warm, highlighting the fluid movement and high-quality finish of the garment. The atmosphere is one of curated, discerning fashion for a sophisticated clientele." src="https://lh3.googleusercontent.com/aida/ADBb0ugF34YCi8AS2RCjFQgr3k0qS0HKD8gqQezrutAhBKUBZbZ06GlB3bDBEqfSuewmAPmz8Y-t3_Cs1Hrx7JuIVfnzRTu3EqfdLrp72n82QTtlRljr31_126934oO5Gtn00PBPfszdL69sB32VefnTCPHxAg1geliq8NatBoA95qtFT53TAKuRawueyZzuMHzjlZNnTWhUlXk9fiCD1aMwjHj9WjGRRy9oFRz1xdLztjrH5StLhzJtuNxydQ"/>
+<button class="absolute bottom-4 right-4 bg-white/80 p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="text-center">
+<p class="font-headline-md text-[18px] mb-1">絲滑寬口長褲</p>
+<p class="font-label-caps text-secondary">NT$ 4,500</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant">
+<div class="flex flex-col items-center py-section-gap px-margin-x w-full max-w-container-max mx-auto text-center gap-gutter">
+<h2 class="font-headline-md text-headline-md font-bold text-primary tracking-widest">VOGUE MODE</h2>
+<div class="flex flex-wrap justify-center gap-x-12 gap-y-4">
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors" href="#">聯繫我們</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors" href="#">常見問題</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors" href="#">配送與退貨</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors" href="#">服務條款</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors" href="#">隱私政策</a>
+</div>
+<div class="flex gap-8 mt-4">
+<a class="text-secondary hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+</a>
+<a class="text-secondary hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="public">public</span>
+</a>
+<a class="text-secondary hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</a>
+</div>
+<p class="font-body-md text-secondary mt-8 opacity-60">© 2024 VOGUE MODE. 版權所有。</p>
+</div>
+</footer>
+<!-- Bottom Nav for Mobile -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-background border-t border-outline-variant flex justify-around items-center px-4 pb-4 h-20 z-50">
+<a class="flex flex-col items-center justify-center text-secondary pt-2" href="index.html">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-caps text-[10px] mt-1">首頁</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary pt-2" href="product_list.html">
+<span class="material-symbols-outlined" data-icon="search_insights">search_insights</span>
+<span class="font-label-caps text-[10px] mt-1">探索</span>
+</a>
+<button class="flex flex-col items-center justify-center text-primary border-t-2 border-primary pt-2">
+<span class="material-symbols-outlined" data-icon="favorite" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="font-label-caps text-[10px] mt-1">收藏</span>
+</button>
+<button class="flex flex-col items-center justify-center text-secondary pt-2">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-caps text-[10px] mt-1">帳戶</span>
+</button>
+</nav>
+</body></html>
